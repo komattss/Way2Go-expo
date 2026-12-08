@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "way2go-app",
-    "slug": "way2go-app",
+    "name": "Way2Go",
+    "slug": "way2go",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,6 +20,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }
